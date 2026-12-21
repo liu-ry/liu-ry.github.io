@@ -20,8 +20,8 @@
       <nav class="nav" aria-label="Primary navigation">
         <a href="#news" data-i18n="navNews">经历</a>
         <a href="#projects" data-i18n="navProjects">项目</a>
-        <a href="#publications" data-i18n="navPublications">论文</a>
-        <a href="#patents" data-i18n="navPatents">专利</a>
+        <!-- <a href="#publications" data-i18n="navPublications">论文</a> -->
+        <!-- <a href="#patents" data-i18n="navPatents">专利</a> -->
       </nav>
 
       <div class="controls" aria-label="Display controls">
@@ -69,7 +69,9 @@
 
           <div class="sidebar-card">
             <p data-i18n="focusText">
-              关注视觉算法、diffusion、VLA、WM，关注视触觉/力觉等模态的应用，关注 UMI、EGO 等数采形式以及跨本体研究进展。
+              研究聚焦 VLA、VTLA 与世界模型
+              关注视触觉、多模态数据与真机部署
+              以 RL 与 DAgger 构建真机反馈闭环
             </p>
           </div>
         </aside>
@@ -77,13 +79,13 @@
         <div class="content">
           <section class="section intro-section">
             <p data-i18n="introOne">
-              目前专注于 VLA、WM、DP 等具身算法的研究、探索及部署使用。已在越疆、瑞尔曼、UR、珞石、天机等机械臂，大寰、Robotiq、知行等夹爪，灵心巧手、兆威等灵巧手上进行算法的真机部署与调试。
+              具身智能最终要在真实机器人上可靠地工作。当前研究以 VLA、VTLA 与世界模型为核心，围绕视触觉融合、模型架构设计与训练展开，并持续关注模型能力如何落到真机上的稳定表现。
             </p>
             <p data-i18n="introTwo">
-              过去的一段时间，持续在 VLA 多任务泛化、UMI/EGO 等无本体数采、跨本体应用、触觉模态融合等方向进行探索。
+              以模型研究为中心，工作向前延伸到数据底座，向后落至真实硬件。真机遥操作、UMI 与多模态采集，配合面向动作、观测和语言任务的标注规范与质检，构成可复用的数据基础；算法则在越疆、瑞尔曼、UR、珞石、天机等机械臂，大寰、Robotiq、知行等夹爪，以及灵心巧手、兆威等灵巧手上完成部署与调试，并通过基于 RTC 的异步推理框架，改善同步执行的卡顿与响应速度。
             </p>
             <p class="highlight-callout" data-i18n="introThree">
-              当前正在探索真机强化学习后训练，以提升任务成功率，实现人类在环(DAgger介入)的数据飞轮闭环。
+              真机部署中的评测结果、长尾场景与失败案例，经由强化学习和 DAgger 回流到数据集与下一轮训练，使模型在真实反馈中持续修正，也让数据、模型与部署形成彼此牵引的闭环。
             </p>
           </section>
 
@@ -93,15 +95,15 @@
                 <div>
                   <p class="flywheel-kicker">
                     <span class="flywheel-kicker-dot" aria-hidden="true"></span>
-                    <span data-i18n="flywheelKicker">ROBOT LEARNING · POLICY ITERATION</span>
+                    <span data-i18n="flywheelKicker">DATA · MODEL · REAL-ROBOT LOOP</span>
                   </p>
-                  <h2 id="dataFlywheelTitle" data-i18n="flywheelTitle">经验地图</h2>
+                  <h2 id="dataFlywheelTitle" data-i18n="flywheelTitle">具身智能闭环</h2>
                 </div>
               </figcaption>
 
               <div class="flywheel-diagram" aria-describedby="flywheelSummary">
                 <p class="visually-hidden" id="flywheelSummary" data-i18n="flywheelSummary">
-                  数据集搭建、数据管线搭建、模型训练、真机部署与真机强化学习依次构成持续迭代的完整闭环。
+                  数据采集、数据标注、模型研究、部署优化与强化学习飞轮依次衔接，真机评测结果、长尾场景与失败案例回流到数据集和下一轮训练，形成持续迭代的完整闭环。
                 </p>
 
                 <div class="flywheel-orbit" aria-hidden="true">
@@ -113,7 +115,7 @@
                 </div>
 
                 <div class="flywheel-center">
-                  <strong data-i18n="flywheelCenterTitle">技能闭环</strong>
+                  <strong data-i18n="flywheelCenterTitle">真机反馈</strong>
                   <span data-i18n="flywheelCenterSubtitle">持续迭代</span>
                 </div>
 
@@ -126,8 +128,8 @@
                     </svg>
                   </span>
                   <span class="flywheel-node-copy">
-                    <strong data-i18n="flywheelCollection">数据集搭建</strong>
-                    <small data-i18n="flywheelCollectionDetail">多源真机 · UMI / EGO</small>
+                    <strong data-i18n="flywheelCollection">数据采集</strong>
+                    <small data-i18n="flywheelCollectionDetail">遥操作 · UMI · 多模态</small>
                   </span>
                 </div>
 
@@ -142,8 +144,8 @@
                     </svg>
                   </span>
                   <span class="flywheel-node-copy">
-                    <strong data-i18n="flywheelPipeline">数据管线搭建</strong>
-                    <small data-i18n="flywheelPipelineDetail">清洗 · 标注 · 配比</small>
+                    <strong data-i18n="flywheelPipeline">数据标注</strong>
+                    <small data-i18n="flywheelPipelineDetail">动作 · 观测 · 语言任务</small>
                   </span>
                 </div>
 
@@ -156,8 +158,8 @@
                     </svg>
                   </span>
                   <span class="flywheel-node-copy">
-                    <strong data-i18n="flywheelTraining">模型训练</strong>
-                    <small data-i18n="flywheelTrainingDetail">VLA · WM · DP</small>
+                    <strong data-i18n="flywheelTraining">模型研究</strong>
+                    <small data-i18n="flywheelTrainingDetail">VLA · VTLA · WM</small>
                   </span>
                 </div>
 
@@ -171,8 +173,8 @@
                     </svg>
                   </span>
                   <span class="flywheel-node-copy">
-                    <strong data-i18n="flywheelDeployment">真机部署</strong>
-                    <small data-i18n="flywheelDeploymentDetail">多构型真机验证</small>
+                    <strong data-i18n="flywheelDeployment">部署优化</strong>
+                    <small data-i18n="flywheelDeploymentDetail">真机 · RTC 异步推理</small>
                   </span>
                 </div>
 
@@ -185,8 +187,8 @@
                     </svg>
                   </span>
                   <span class="flywheel-node-copy">
-                    <strong data-i18n="flywheelRl">真机强化学习</strong>
-                    <small data-i18n="flywheelRlDetail">HIL · DAgger 纠错</small>
+                    <strong data-i18n="flywheelRl">强化学习飞轮</strong>
+                    <small data-i18n="flywheelRlDetail">RL · DAgger · 案例回流</small>
                   </span>
                 </div>
               </div>
@@ -313,6 +315,7 @@
                   </div>
                 </div>
               </article>
+              <!--
               <article class="project-item">
                 <div class="project-layout">
                   <div class="project-media-stack">
@@ -332,6 +335,7 @@
                   </div>
                 </div>
               </article>
+              -->
               <article class="project-item">
                 <div class="project-layout">
                   <div class="project-media-stack">
@@ -354,6 +358,7 @@
             </div>
           </section>
 
+          <!--
           <section class="section" id="publications">
             <h2 data-i18n="publicationsTitle">Selected Publications</h2>
 
@@ -399,7 +404,9 @@
               </div>
             </article>
           </section>
+          -->
 
+          <!--
           <section class="section" id="patents">
             <h2 data-i18n="patentsTitle">Patents</h2>
 
@@ -431,6 +438,7 @@
               </div>
             </article>
           </section>
+          -->
 
         </div>
       </div>

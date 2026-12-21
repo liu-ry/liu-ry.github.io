@@ -681,6 +681,7 @@ h3 {
   font-size: clamp(11px, 1.05vw, 13px);
   line-height: 1.35;
   white-space: normal;
+  word-break: keep-all;
 }
 
 .flywheel-node-collection {
@@ -1103,6 +1104,8 @@ h3 {
 
   .flywheel-node-copy small {
     font-size: 11px;
+    word-break: normal;
+    overflow-wrap: anywhere;
   }
 
   .flywheel-node-pipeline {
@@ -1186,21 +1189,21 @@ h3 {
   }
 
   .flywheel-node {
-    grid-template-columns: 26px minmax(0, 1fr);
-    gap: 5px 6px;
-    width: 106px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(96px, 29vw, 112px);
     min-height: 66px;
-    padding: 8px 9px;
+    padding: 8px 7px;
+    text-align: center;
   }
 
   .flywheel-node-icon {
-    width: 26px;
-    height: 26px;
+    display: none;
   }
 
-  .flywheel-node-icon svg {
-    width: 16px;
-    height: 16px;
+  .flywheel-node-index {
+    display: none;
   }
 
   .flywheel-node-copy strong {
@@ -1209,6 +1212,11 @@ h3 {
 
   .flywheel-node-copy small {
     font-size: 10px;
+  }
+
+  .flywheel-node-copy {
+    justify-items: center;
+    padding-right: 0;
   }
 
   .flywheel-node-pipeline {
@@ -1241,8 +1249,12 @@ h3 {
   }
 
   .flywheel-node {
-    width: 96px;
-    padding: 7px 8px;
+    width: 100px;
+    padding: 7px 6px;
+  }
+
+  .flywheel-node-copy strong {
+    font-size: 13px;
   }
 
   .flywheel-node-pipeline {
